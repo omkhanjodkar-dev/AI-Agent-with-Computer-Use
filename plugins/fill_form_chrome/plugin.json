@@ -1,0 +1,12 @@
+{
+  "name": "Chrome Form Filler",
+  "version": "0.1.0",
+  "description": "A plugin to automatically fill a form in Google Chrome.",
+  "entrypoint": "main.py",
+  "permissions": [
+    "keyboard.type",
+    "mouse.move",
+    "mouse.click",
+    "screen.read_text"
+  ]
+}
